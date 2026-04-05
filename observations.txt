@@ -1,0 +1,10 @@
+In this assignment, I applied clustering techniques to 
+group movies based on their numerical features. The results 
+showed that K-means created more structured and well-separated 
+clusters, while DBSCAN struggled due to the large scale of the 
+data and identified many points as noise. The Silhouette Score 
+confirmed that K-means performed better in terms of cluster quality. 
+Additionally, the Elbow Method indicated that the optimal number of 
+clusters is around 4. Overall, this exercise demonstrated how different 
+clustering algorithms behave on real-world data and highlighted the 
+importance of feature scaling and parameter selection.
